@@ -3,6 +3,7 @@
 #include <array>
 #include <cstdint>
 #include <iostream>
+#include <cstdlib>
 #include <map>
 #include <stdexcept>
 #include <tuple>

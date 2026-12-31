@@ -1,6 +1,6 @@
 import Init
 
-/- Exponent bookkeeping behind (3) and (4).
+/- Exponent bookkeeping for the ordinary and wrapped coefficients.
    L and R are the unshifted exponents after extracting r-powers.
    The two possible positive remainders of a number in [1,2n)
    are distinguished explicitly, including the endpoint n. -/

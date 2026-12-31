@@ -1,4 +1,4 @@
-// Normalised series (3), (4), graded by initial r-degree.
+// Normalised convolutions, graded by initial r-degree.
 #include <algorithm>
 #include <array>
 #include <iostream>

@@ -87,13 +87,3 @@ def table(p,s,m,length):
     if len(cols)!=size(m,s==0):
         raise ValueError((p,s,m,len(cols)))
     return cols
-
-if __name__=='__main__':
-    import sys
-    from reference import echelon
-    for p in map(int, sys.argv[1:]):
-        h=(p-1)//6
-        for s in [0,1,h//3,h//5]:
-            if s and h%s: continue
-            print(p,s,[(len(M),len(echelon(M,p))) for m in range(4)
-                       for M in [table(p,s,m,min(h, size(m,not s)+8))]])

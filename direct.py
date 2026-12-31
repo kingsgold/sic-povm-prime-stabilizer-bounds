@@ -61,11 +61,3 @@ def small(p,d):
     k=len(echelon(functions(p,d,p),p))
     if k>best[-1]:best=[p,d,p,k]
     return best
-
-if __name__=='__main__':
-    import sys
-    for row in open(sys.argv[1]):
-        p,d,*r=map(int,row.split())
-        target=49 if d>1 else 67
-        if sum(r)<target and 2*target<=p+1<=300:
-            print(*small(p,d),flush=True)
