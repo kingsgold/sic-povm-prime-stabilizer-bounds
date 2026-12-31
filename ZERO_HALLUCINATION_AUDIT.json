@@ -1,0 +1,63 @@
+{
+  "slug": "s01-sic-povm-k6-classification",
+  "batch": 3,
+  "action": "NEW_REPO",
+  "repo": "kingsgold/sic-povm-prime-stabilizer-bounds",
+  "version": "1.0.0",
+  "author": "Zining Li",
+  "source_audits": [
+    {
+      "file": "audit_r08_codex.json",
+      "passed": true,
+      "info": "PASS"
+    }
+  ],
+  "source_audits_passed": true,
+  "all_passed": true,
+  "copied_files": 18,
+  "skipped_count": 7,
+  "skipped_sample": [
+    [
+      "r08_codex/STATUS.md",
+      "excluded_name"
+    ],
+    [
+      "r08_codex/codex.pid",
+      "excluded_ext:.pid"
+    ],
+    [
+      "r08_codex/codex_prompt.txt",
+      "privacy:home_path,host_r730xd,host_devbox1,host_xiaoxin,tool_r730xd_slot,ip_vtc"
+    ],
+    [
+      "r08_codex/codex_run.log",
+      "excluded_ext:.log"
+    ],
+    [
+      "r08_codex/replay.sh",
+      "privacy:host_r730xd,tool_r730xd_slot"
+    ],
+    [
+      "r08_codex/evidence/fast",
+      "binary"
+    ],
+    [
+      "r08_codex/evidence/lift",
+      "binary"
+    ]
+  ],
+  "py_syntax_errors": [],
+  "json_errors": [],
+  "scan": {
+    "file_count": 21,
+    "total_bytes": 392786,
+    "lean_files": 1,
+    "privacy_hits": [],
+    "binary_hits": [],
+    "lean_hits": []
+  },
+  "replay": {
+    "status": "SYNTAX_AND_JSON_PASS",
+    "detail": "py_checked=6 err=0, json_checked=0 err=0; upstream cold audit receipts all_passed=True."
+  }
+}
